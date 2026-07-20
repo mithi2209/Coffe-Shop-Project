@@ -1,5 +1,149 @@
+/* Universal Styles */
 *{
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
     font-family: "Arimo", sans-serif;
 }
+/* Shared Styles */
+.primary-btn{
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 700;
+    color: #2E2622;
+    padding: 16px 34px ;
+    border-radius: 30px;
+    background-color: #E9B44C;
+}
+.primary-btn:hover{
+    background-color: #fcd890;
+}
+
+ /* Header Section  */
+
+    /* Navbar  */
+    nav{
+        padding: 20px 8%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: #2E2622;
+    }
+    .navbar-left{
+        gap:10px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .nav-title{
+        font-size: 26px;
+        font-weight: 700;
+        color: #E9B44C;
+        letter-spacing: 1.5px;
+    }
+    nav ul {
+        gap: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    nav ul li{
+        list-style: none;
+    }
+    nav ul li > a{
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 25.6px;
+        color: #FBF6EF;
+        text-decoration: none;
+    }
+
+    /* Banner */
+    .banner-container{
+        background-image:   linear-gradient(to bottom,
+        rgba(20, 15, 12, 0.55),
+        rgba(20, 15, 12, 0.65)   ) , 
+        url("../image/bg-image.avif");
+
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        width: 100%;
+        height: 80vh;
+        display: grid;
+        align-items: center;
+        justify-content: center;
+    }
+    .banner-contents-parent{
+        text-align: center;
+    }
+    .banner-contents-parent h6{
+        font-size: 14px;
+        color: #E9B44C;
+        line-height: 22.4px;
+        letter-spacing: 3px;
+    }
+    .banner-contents-parent h1{
+        width: 80%;
+        font-size: 52px;
+        color: #FBF6EF;
+        font-weight: 700;
+        line-height: 80px;
+        margin: 15px auto 0 auto;
+       
+    }
+    .banner-contents-parent p{
+        width: 55%;
+        font-size: 17px;
+        color: #F0E9DD;
+        line-height: 27.2px;
+        margin: 20px auto 40px auto;
+    }
+
+/* Responsive for SMALL Device */
+  @media screen and (max-width:576px) {
+    /*  Navbar */
+    nav{
+        gap: 15px;
+        flex-direction: column;
+    }
+    nav ul{
+        gap: 30px;
+    }
+    nav ul li >a{
+        font-size: 16px;
+    }
+    .banner-contents-parent h6{
+        line-height: normal;
+    }
+     .banner-contents-parent h1{
+        width: 100%;
+        font-size: 30px;
+        line-height: 40px;
+    }
+    .banner-contents-parent p{
+        width: 80%;
+        font-size: 16px;
+        line-height: 26px;
+        margin: 15px auto 30px auto;
+    }
+  
+  }
+/* Responsive for MEDIUM Device */
+  @media screen and (min-width:576px) and (max-width:992px){
+    /*  Navbar */
+    nav ul{
+        gap: 20px;
+    }
+    /* Banner */
+    .banner-contents-parent h1{
+        font-size: 42px;
+        line-height: 50px;
+    }
+    .banner-contents-parent p{
+        width: 70%;
+        margin: 15px auto 30px auto;
+    }
+  }
