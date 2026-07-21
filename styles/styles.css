@@ -198,6 +198,52 @@
         font-weight: 700;
         color: #E9B44C;
     }
+    /* What Make us Different Section */
+    .different-section-parent{
+        padding: 80px 0;
+    }
+    .different-section-heading{
+        text-align: center;
+    }
+    .different-section-heading h5{
+        font-size: 16px;
+        font-weight: 600;
+        color: #E9B44C;
+        line-height: 20.8px;
+        letter-spacing: 2px;
+    }
+    .different-section-heading h2{
+        font-size: 45px;
+        font-weight: 700;
+        line-height: 54px;
+        margin-top: 10px;
+        margin-bottom: 80px;
+    }
+    .differents-cards-container{
+        gap: 50px;
+        display: grid;
+        align-items: center;
+        justify-content: center;
+        grid-template-columns: repeat(3,1fr);
+    }
+    .different-card{
+        text-align: center;
+    }
+    .different-card h4{
+        font-size: 20px;
+        color: #2E2622;
+        font-weight: 700;
+        line-height: 30px;
+        margin-top: 15px;
+        margin-bottom: 10px;
+    }
+    .different-card p{
+        color: #2E2622;
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 25.6px;
+        letter-spacing: 1px;
+    }
 /* Responsive for SMALL Device */
   @media screen and (max-width:576px) {
     /*  Navbar */
@@ -272,7 +318,22 @@
     .card-subtitle{
         font-size: 15px;
     }
-   
+   /* What Make us Different Section */
+    .different-section-parent{
+        padding: 60px 30px;
+    }
+    
+    .different-section-heading h2{
+        font-size: 30px;
+        margin-top: 8px;
+        margin-bottom: 50px;
+        line-height: 40px;
+    }
+    .differents-cards-container{
+        grid-template-columns: repeat(1,1fr);
+    }
+  
+ 
   }
 /* Responsive for MEDIUM Device */
   @media screen and (min-width:576px) and (max-width:992px){
@@ -327,5 +388,19 @@
         gap: 30px;
         grid-template-columns: repeat(2,1fr);
     }
-    
+    /* What Make us Different Section */
+    .different-section-parent{
+        padding: 70px 30px;
+    }
+    .different-section-heading h2{
+        font-size: 40px;
+        margin-bottom: 70px;
+    }
+    .differents-cards-container{
+        gap: 20px;
+    }
+    .different-card p{
+        line-height: 22px;
+        letter-spacing:0.5px;
+    }
   }
