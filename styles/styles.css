@@ -466,8 +466,7 @@
         font-size: 15px;
     }
    /* What Make us Different Section */
-    .different-section-parent ,
-    .opening-hours-section-parent{
+    .different-section-parent {
         padding: 60px 30px;
     }
     
@@ -482,6 +481,9 @@
     }
 
     /* Opening Hours Section */
+    .opening-hours-section-parent{
+        padding: 10px 30px 60px 30px;
+    }
     .opening-hours-heading h2 {
         font-size: 35px;
         margin-bottom: 40px;
@@ -631,8 +633,7 @@
         padding: 30px;
     }
     /* What Make us Different Section */
-    .different-section-parent
-    ,.opening-hours-section-parent {
+    .different-section-parent {
         padding: 90px 30px 30px 30px;
     }
     .different-section-heading h2{
@@ -661,6 +662,9 @@
     }
 
     /* Always Open Section */
+    .opening-hours-section-parent{
+        padding: 60px 30px 30px 30px;
+    }
      .always-open-section-container{
        padding: 60px 30px 70px 30px;
    }
