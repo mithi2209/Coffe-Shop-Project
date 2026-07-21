@@ -12,20 +12,26 @@
     font-size: 15px;
     font-weight: 700;
     color: #2E2622;
-    padding: 16px 34px ;
+    padding: 18px 35px ;
     border-radius: 30px;
     background-color: #E9B44C;
 }
 .primary-btn:hover{
     background-color: #fcd890;
 }
+.container{
+    max-width: 1400px;
+    margin: 0 auto;
+}
 
- /* Header Section  */
+
+ /* Header Section Styles  */
 
     /* Navbar  */
+  
     nav{
-        padding: 20px 8%;
         display: flex;
+        padding: 20px 8% ;
         align-items: center;
         justify-content: space-between;
         background-color: #2E2622;
@@ -101,12 +107,47 @@
         line-height: 27.2px;
         margin: 20px auto 40px auto;
     }
+/* Main Section Styles */
+    main{
+        background-color: #FBF6EF;
+    }
+    /*Our Story Section */
+    .our-section-container{
+        gap: 80px;
+        display: grid;
+        padding: 80px 0;
+        align-items: center;
+        justify-content: center;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .our-section-container img{
+        max-width: 100%;
+        border-radius: 12px;
+    }
+    .our-story-contents-parent h2{
+        font-size: 40px;
+        font-weight: 700;
+        line-height: 48px;
+    }
+    .our-story-first-des{
+        color: #5A4F47;
+        font-size: 18px;
+        line-height: 25.6px;
+        margin-top: 17px;
+    }
+    .our-story-second-des{
+        color: #5A4F47;
+        font-size: 18px;
+        line-height: 25.6px;
+        margin: 20px auto;
+    }
 
 /* Responsive for SMALL Device */
   @media screen and (max-width:576px) {
     /*  Navbar */
     nav{
-        gap: 15px;
+        gap: 20px;
+        padding: 20px 20px;
         flex-direction: column;
     }
     nav ul{
@@ -129,13 +170,40 @@
         line-height: 26px;
         margin: 15px auto 30px auto;
     }
+    /*Our Story Section */
+     .our-section-container{
+        gap: 20px;
+        padding: 60px 20px;
+        grid-template-columns: repeat(1, 1fr);
+    }
+ 
+    .our-story-contents-parent h2{
+        font-size: 30px;
+        line-height: 40px;
+    }
+    .our-story-first-des{
+        font-size: 16px;
+        line-height: 24px;
+        margin-top: 17px;
+    }
+    .our-story-second-des{
+        font-size: 16px;
+        line-height: 24px;
+        margin: 20px auto;
+    }
+    .primary-btn{
+        padding: 16px 32px;
+    }
   
   }
 /* Responsive for MEDIUM Device */
   @media screen and (min-width:576px) and (max-width:992px){
     /*  Navbar */
+    nav{
+        padding: 20px 30px;
+    }
     nav ul{
-        gap: 20px;
+        gap: 30px;
     }
     /* Banner */
     .banner-contents-parent h1{
@@ -145,5 +213,28 @@
     .banner-contents-parent p{
         width: 70%;
         margin: 15px auto 30px auto;
+    }
+     /*Our Story Section */
+     .our-section-container{
+        gap: 30px;
+        padding: 70px 30px;
+    }
+ 
+    .our-story-contents-parent h2{
+        font-size: 36px;
+        line-height:normal;
+    }
+    .our-story-first-des{
+        font-size: 16px;
+        line-height: normal;
+        margin-top: 10px;
+    }
+    .our-story-second-des{
+        font-size: 16px;
+        line-height:normal;
+        margin: 15px auto 20px auto;
+    }
+    .primary-btn{
+        padding: 15px 32px;
     }
   }
