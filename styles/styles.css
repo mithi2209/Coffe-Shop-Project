@@ -199,20 +199,24 @@
         color: #E9B44C;
     }
     /* What Make us Different Section */
-    .different-section-parent{
+    .different-section-parent, 
+    .opening-hours-section-parent{
         padding: 80px 0;
     }
-    .different-section-heading{
+    .different-section-heading ,
+    .opening-hours-heading{
         text-align: center;
     }
-    .different-section-heading h5{
+    .different-section-heading h5, 
+    .opening-hours-heading h5{
         font-size: 16px;
         font-weight: 600;
         color: #E9B44C;
         line-height: 20.8px;
         letter-spacing: 2px;
     }
-    .different-section-heading h2{
+    .different-section-heading h2 ,
+    .opening-hours-heading h2 {
         font-size: 45px;
         font-weight: 700;
         line-height: 54px;
@@ -244,6 +248,34 @@
         line-height: 25.6px;
         letter-spacing: 1px;
     }
+
+    /* Opening Hours Section */
+     table ,
+     td{
+        width: 60%;
+        margin: 0 auto;
+        border: 2px solid #2E2622;;
+        border-collapse: collapse;
+        
+    }
+     thead{
+        background-color: #2E2622; 
+    }
+
+    th{
+        text-align: left;
+        font-size: 16px;
+        color: #E9B44C;
+        font-weight: 700;
+        padding: 18px 24px;
+        line-height: 25.6px;
+    }
+    td{
+        padding: 18px 24px;
+        font-size: 17px;
+        font-weight: 500;
+    }
+   
 /* Responsive for SMALL Device */
   @media screen and (max-width:576px) {
     /*  Navbar */
@@ -319,7 +351,8 @@
         font-size: 15px;
     }
    /* What Make us Different Section */
-    .different-section-parent{
+    .different-section-parent ,
+    .opening-hours-section-parent{
         padding: 60px 30px;
     }
     
@@ -332,8 +365,27 @@
     .differents-cards-container{
         grid-template-columns: repeat(1,1fr);
     }
-  
- 
+
+    /* Opening Hours Section */
+    .opening-hours-heading h2 {
+        font-size: 35px;
+        margin-bottom: 40px;
+        line-height:40px;
+    }
+     table ,
+     td{
+        width: 100%;
+    }
+    th{
+        font-size: 15px;
+        padding: 12px 16px;
+    }
+    
+    td{
+        padding: 8px 6px;
+        font-size: 14px;
+    }
+   
   }
 /* Responsive for MEDIUM Device */
   @media screen and (min-width:576px) and (max-width:992px){
@@ -389,7 +441,8 @@
         grid-template-columns: repeat(2,1fr);
     }
     /* What Make us Different Section */
-    .different-section-parent{
+    .different-section-parent
+    ,.opening-hours-section-parent {
         padding: 70px 30px;
     }
     .different-section-heading h2{
@@ -403,4 +456,19 @@
         line-height: 22px;
         letter-spacing:0.5px;
     }
+    /* Opening Hours Section */
+     .opening-hours-heading h2{
+        margin-bottom: 50px;
+     }
+     table ,
+     td{
+        width: 80%;
+        
+    }
+
+    td{
+        padding: 14px 18px;
+    }
+   
+  
   }
