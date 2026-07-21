@@ -36,13 +36,14 @@
         justify-content: space-between;
         background-color: #2E2622;
     }
-    .navbar-left{
+    .navbar-left ,
+    .footer-left{
         gap:10px;
         display: flex;
         align-items: center;
-        justify-content: space-between;
     }
-    .nav-title{
+    .nav-title,
+    .footer-title{
         font-size: 26px;
         font-weight: 700;
         color: #E9B44C;
@@ -330,6 +331,66 @@
         letter-spacing: 1px;
         margin-top: 5px;
    }
+/* Footer Section  */
+    footer{
+        background-color: #2E2622;
+    }
+    .footer-container{
+        padding: 80px 0;
+    }
+    .footer-first{
+        display: flex;
+        /* align-items: center; */
+        justify-content: space-between;
+    }
+    .footer-left-subtitle{
+        text-align: left;
+        font-size: 16px;
+        color: #CFC6BB;
+        font-weight: 500;
+        line-height: 22.4px;
+        margin: 14px 0 0 0;
+    }
+    .quick-links h4 ,
+    .contact h4{
+        text-align: left;
+        font-size: 20px;
+        color: #E9B44C;
+        font-weight: 700;
+        line-height: 28.8px;
+        margin-bottom: 14px ;
+    }
+    .quick-links li{
+        list-style: none;
+        text-align: left;
+    }
+    .quick-links li >a ,
+    .contact p,
+    .footer-second p{
+        font-size: 15px;
+        color: #CFC6BB;
+        line-height: 22.4px;
+        text-decoration: none;
+    }
+    .quick-links-2 , .email{
+        margin: 14px 0;
+    }
+    .underline{
+        margin: 30px 0;
+        border: 1px solid #443C35 ;
+    }
+    .footer-second{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .social-links{
+        gap: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+   
 /* Responsive for SMALL Device */
   @media screen and (max-width:576px) {
     /*  Navbar */
@@ -473,6 +534,45 @@
         margin-top: 5px;
 
    }
+/* Footer Section  */
+ .footer-container{
+        padding: 60px 40px;
+    }
+    .footer-first{
+       flex-wrap: wrap;
+       gap: 30px;
+        
+    }
+    .footer-left{
+        justify-content: center;
+    }
+    .footer-title{
+        font-size: 24px;
+    }
+    .footer-left-subtitle{
+        text-align: center;
+        font-size: 15px;
+        margin: 8px 0px 0 0px;
+    }
+    .quick-links h4 ,
+    .contact h4{
+        font-size: 18px;
+        margin-bottom: 8px;
+    }
+   
+    .quick-links-2 , .email{
+        margin: 8px 0;
+    }
+    .footer-second p{
+        font-size: 14px;
+        line-height: 20px;
+    }
+    .social-links{
+        gap: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
   }
 /* Responsive for MEDIUM Device */
   @media screen and (min-width:576px) and (max-width:992px){
@@ -576,5 +676,9 @@
     right: 20px;
    }
    
-  
-  }
+/* Footer Section  */
+    .footer-container{
+        padding: 80px 30px;
+    }
+   
+}
