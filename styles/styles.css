@@ -200,8 +200,7 @@
         color: #E9B44C;
     }
     /* What Make us Different Section */
-    .different-section-parent, 
-    .opening-hours-section-parent{
+    .different-section-parent{
         padding: 80px 0;
     }
     .different-section-heading ,
@@ -251,6 +250,9 @@
     }
 
     /* Opening Hours Section */
+    .opening-hours-section-parent{
+        padding: 60px 0  40px 0;
+    }
      table ,
      td{
         width: 60%;
@@ -278,7 +280,7 @@
     }
    /* Always Open Section */
    .always-open-section-container{
-       padding: 70px 0;
+       padding: 50px 0 80px 0;
    }
    .always-open-section-parent{
         position: relative;
